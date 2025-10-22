@@ -1,0 +1,43 @@
+Analisando Dados de Redes Sociais com Base em Consultas de Grafos
+Analisar dados de redes sociais com base em consultas de grafos é uma abordagem poderosa para entender conexões, influências e padrões de comportamento. Aqui está um panorama completo:
+
+🧠 O que são Grafos em Redes Sociais?
+Um grafo é uma estrutura composta por:
+
+Nós (vértices): representam entidades como usuários, páginas, hashtags.
+
+Arestas (ligações): representam relações como amizade, curtidas, compartilhamentos, menções.
+
+Esses grafos podem ser:
+
+Direcionados: como seguidores no Instagram (A segue B, mas B não segue A).
+
+Indirecionados: como amizades no Facebook (A e B são amigos).
+
+🔍 Aplicações Práticas
+1. Identificação de Influenciadores
+Métricas como grau do nó e centralidade ajudam a encontrar os usuários mais conectados e influentes.
+
+2. Detecção de Comunidades
+Algoritmos como Louvain ou Label Propagation identificam grupos de usuários que interagem mais entre si, revelando bolhas sociais ou nichos.
+
+3. Propagação de Informações
+Modelos de difusão analisam como uma mensagem viral se espalha, quem são os multiplicadores e qual o alcance potencial.
+
+4. Monitoramento de Crises
+Grafos ajudam a mapear quem está espalhando informações negativas sobre uma marca e prever o impacto.
+
+5. Detecção de Fake News
+Padrões incomuns de conexão, como contas que compartilham conteúdo simultaneamente, podem indicar redes automatizadas ou coordenadas.
+
+🛠️ Ferramentas e Tecnologias
+Neo4j + Cypher: Banco de dados de grafos com linguagem de consulta própria.
+
+NetworkX (Python): Biblioteca para análise e visualização de grafos.
+
+Gephi: Ferramenta visual para explorar redes complexas.
+
+v-tracker: Plataforma que aplica grafos para mapear influência e engajamento em redes sociais.
+
+📚 Quer aprender na prática?
+O bootcamp gratuito da DIO com Neo4j ensina tudo isso com projetos reais, incluindo análise de redes sociais e comportamento.
